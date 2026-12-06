@@ -34,7 +34,7 @@ My public work combines research, frameworks and working software.
 | ----------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **[PALO Framework](https://github.com/sev7enITA/PALOframework)**                    | Operational AI governance across the AI lifecycle, including agentic governance, authority controls, policy enforcement, evidence and assurance. |
 | **[PolicyWatcher](https://github.com/sev7enITA/policywatcher)**                     | Regulatory intelligence and evidence-backed monitoring of corporate privacy, AI and policy changes.   
-| **[OnToGraPh](https://github.com/sev7enITA/OntoGraph)**                             | independent open-source framework for semantic governance of AI and Agents.   
+| **[OnToGraPh](https://github.com/sev7enITA/OntoGraph)**                             | Open-source framework for semantic governance of AI and Agents with GUI.   
 | **[DDP Framework](https://github.com/sev7enITA/DDPFramework)**                      | Privacy engineering and privacy-as-code approaches for translating data protection requirements into operational controls.                       |
 | **[EU AI Act Incident Report](https://github.com/sev7enITA/EUAIACTIncidentReport)** | Open prototype for structured AI incident reporting and governance evidence.                                                                     |
 | **[AudioEnhancerMAX](https://github.com/sev7enITA/AudioEnhancerMAX)**               | Local-first AI-assisted audio enhancement, transcription, TTS and edge processing.                                                               |
